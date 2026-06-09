@@ -71,7 +71,7 @@ You can temporarily use a local MongoDB instance through MongoDB Compass.
 Example:
 
 ```env
-MONGO_URL=mongodb://127.0.0.1:27017/attendance_management
+MONGO_URL=mongodb://127.0.0.1:27017/attendance
 ```
 
 This issue is related to Atlas DNS/network resolution and not the application code.
